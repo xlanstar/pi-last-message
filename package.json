@@ -3,6 +3,12 @@
   "version": "0.1.0",
   "description": "Show your last message in the pi footer. Works with custom footers.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xLanStar/pi-last-message.git"
+  },
+  "homepage": "https://github.com/xLanStar/pi-last-message#readme",
+  "bugs": "https://github.com/xLanStar/pi-last-message/issues",
   "type": "module",
   "keywords": [
     "pi-package",
