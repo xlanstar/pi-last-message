@@ -1,0 +1,30 @@
+{
+  "name": "@modastar/pi-last-message",
+  "version": "0.1.0",
+  "description": "Show your last message in the pi footer. Works with custom footers.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "footer",
+    "statusline"
+  ],
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/last-message.ts"
+    ],
+    "messages": "read-only"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
