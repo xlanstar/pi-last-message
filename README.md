@@ -7,7 +7,7 @@ It is restored when you resume a session and follows `/tree` navigation. Skill c
 ## Install
 
 ```sh
-pi install npm:@modastar/pi-last-message
+pi install npm:pi-last-message
 ```
 
 ## Custom footers

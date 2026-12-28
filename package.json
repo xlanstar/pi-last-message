@@ -1,6 +1,6 @@
 {
-  "name": "@modastar/pi-last-message",
-  "version": "0.1.0",
+  "name": "pi-last-message",
+  "version": "0.1.1",
   "description": "Show your last message in the pi footer. Works with custom footers.",
   "license": "MIT",
   "repository": {
