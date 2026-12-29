@@ -21,6 +21,7 @@
     "README.md"
   ],
   "pi": {
+    "image": "https://raw.githubusercontent.com/xLanStar/pi-last-message/main/assets/preview.png",
     "extensions": [
       "./extensions/last-message.ts"
     ],

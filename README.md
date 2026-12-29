@@ -4,6 +4,8 @@ Shows your last message in the [pi](https://pi.dev) footer, on one line of at mo
 
 It is restored when you resume a session and follows `/tree` navigation. Skill commands show as you typed them (`/skill:name …`).
 
+![pi footer showing the last user message](https://raw.githubusercontent.com/xLanStar/pi-last-message/main/assets/preview.png)
+
 ## Install
 
 ```sh
