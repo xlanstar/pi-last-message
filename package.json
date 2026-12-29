@@ -1,6 +1,6 @@
 {
   "name": "pi-last-message",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Show your last message in the pi footer. Works with custom footers.",
   "license": "MIT",
   "repository": {
